@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Art Vision</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1600&auto=format&fit=crop')
+      center/cover no-repeat;
+    }
+
+    .hero{
+      max-width:900px;
+    }
+
+    .hero h1{
+      font-size:5rem;
+      margin-bottom:20px;
+      color:#facc15;
+      text-shadow:0 0 25px rgba(250,204,21,0.6);
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      line-height:1.8;
+      color:#f3f4f6;
+      margin-bottom:40px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 40px;
+      background:#facc15;
+      color:black;
+      text-decoration:none;
+      border-radius:12px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:white;
+      box-shadow:0 0 30px rgba(250,204,21,0.7);
+    }
+
+    section{
+      padding:100px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .title{
+      text-align:center;
+      font-size:3rem;
+      margin-bottom:60px;
+      color:#facc15;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.4s;
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 30px rgba(250,204,21,0.3);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#fde68a;
+      font-size:1.5rem;
+    }
+
+    .card p{
+      color:#d1d5db;
+      line-height:1.7;
+    }
+
+    .quote{
+      margin-top:80px;
+      text-align:center;
+      font-size:2rem;
+      color:#fef3c7;
+      line-height:1.8;
+      font-style:italic;
+    }
+
+    footer{
+      text-align:center;
+      padding:40px;
+      background:#050505;
+      color:#9ca3af;
+      border-top:1px solid rgba(255,255,255,0.08);
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:3rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+
+      .title{
+        font-size:2rem;
+      }
+
+      .quote{
+        font-size:1.3rem;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="hero">
+
+    <h1>Art Vision</h1>
+
+    <p>
+      Искусство — это язык эмоций, вдохновения и свободы.
+      Откройте мир творчества, красок и воображения.
+    </p>
+
+    <a href="#gallery" class="btn">
+      Смотреть галерею
+    </a>
+
+  </div>
+
+</header>
+
+<section id="gallery">
+
+  <h2 class="title">
+    Мир Искусства
+  </h2>
+
+  <div class="gallery">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>🎨 Живопись</h3>
+
+        <p>
+          Картины передают эмоции через цвет,
+          форму и художественное видение автора.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>🗿 Скульптура</h3>
+
+        <p>
+          Скульптура превращает камень, металл и дерево
+          в настоящие произведения искусства.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>📸 Фотография</h3>
+
+        <p>
+          Фотография сохраняет мгновения,
+          превращая их в вечные истории.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>🎵 Музыка</h3>
+
+        <p>
+          Музыка объединяет людей и создаёт атмосферу,
+          которую невозможно забыть.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="quote">
+    “Искусство смывает с души пыль повседневной жизни.”
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Art Vision — Мир искусства и вдохновения
+</footer>
+
+</body>
+</html>
